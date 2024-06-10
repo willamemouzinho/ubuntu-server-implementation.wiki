@@ -29,4 +29,4 @@ Hello World! Esta wiki tem como objetivo documentar a implementação de um serv
 
 Aqui abrangerei desde a instalação até a configuração de alguns serviços e funcionalidades essenciais para uma infraestrutura de rede. Navegue pelas seções para encontrar informações detalhadas sobre a implementação de cada servidor e procedimentos recomendados a fim de garantir um ambiente de rede estável, seguro e eficiente.
 
-[Vamos começar!](https://github.com/willamemouzinho/)
+[Vamos começar!](https://github.com/willamemouzinho/ubuntu-server-implementation/wiki/2.-Sobre-o-projeto)
