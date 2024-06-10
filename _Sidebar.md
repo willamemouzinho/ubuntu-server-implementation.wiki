@@ -1,4 +1,3 @@
-<!--* [1. Home](https://github.com/willamemouzinho/windows-server-implementation/wiki/1.-Home)-->
 * [1. Home](https://github.com/willamemouzinho/ubuntu-server-implementation/wiki)
 * [2. Sobre o projeto](https://github.com/willamemouzinho/ubuntu-server-implementation/wiki/2.-Sobre-o-projeto)
 * [3. Requisitos mínimos](https://github.com/willamemouzinho/ubuntu-server-implementation/wiki/3.-Requisitos-m%C3%ADnimos)
@@ -12,5 +11,4 @@
 * [11. Web Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/11.-Web-Server)
 * [12. FTP Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/12.-FTP-Server)
 * [13. File Server](https://github.com/willamemouzinho/windows-server-implementation/wiki/13.-File-Server)
-
 * [15. Testando o servidor com uma máquina cliente](https://github.com/willamemouzinho/windows-server-implementation/wiki/15.-Testando-o-servidor-em-uma-m%C3%A1quina-cliente)
